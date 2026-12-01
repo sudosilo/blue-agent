@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T18:02:58.862Z",
- "why": "catch up",
+ "updated": "2026-12-01T18:03:00.957Z",
+ "why": "dq-lilac-opus error",
  "version": 6,
  "anthropicKeyEndsWith": "2AAA",
  "openrouterKeyEndsWith": "adad",
@@ -27,6 +27,19 @@
  },
  "active": [],
  "runs": [
+  {
+   "id": "mx5091t9077c45",
+   "agent": "dq-lilac-opus",
+   "doctrine": "lilac",
+   "model": "claude-opus-5-5",
+   "trigger": "scheduled 18:00 UTC",
+   "status": "error",
+   "saved": false,
+   "started": "2026-12-01T18:03:00.333Z",
+   "ended": "2026-12-01T18:03:00.932Z",
+   "turns": 0,
+   "error": "Anthropic API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChbSp16cq8ZJvNgxP7pLS\"}"
+  },
   {
    "id": "mx508xy3f892c4",
    "agent": "dq-lavender-opus",
@@ -336,19 +349,6 @@
    "saved": false,
    "started": "2026-12-01T16:07:55.054Z",
    "ended": "2026-12-01T16:07:57.402Z",
-   "turns": 0,
-   "error": "OpenRouter 403 for ~openai/gpt-latest: {\"error\":{\"message\":\"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/3c03647c11f913fc3b11732a8c995070b81609e7e8d517b0f3862f06b14279d2 $6.23 of $5.00 used; does not reset.\",\"code\":403,\"metadata\":{\"limit_source\":\"openrouter_key_limit\",\"remedy_hint\":\"Raise or remove this API key's usage limit at https://openrouter."
-  },
-  {
-   "id": "mx4vym6i9800de",
-   "agent": "olive",
-   "doctrine": "olive",
-   "model": "~openai/gpt-latest",
-   "trigger": "scheduled 15:00 UTC",
-   "status": "error",
-   "saved": false,
-   "started": "2026-12-01T16:02:55.050Z",
-   "ended": "2026-12-01T16:02:57.636Z",
    "turns": 0,
    "error": "OpenRouter 403 for ~openai/gpt-latest: {\"error\":{\"message\":\"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/3c03647c11f913fc3b11732a8c995070b81609e7e8d517b0f3862f06b14279d2 $6.23 of $5.00 used; does not reset.\",\"code\":403,\"metadata\":{\"limit_source\":\"openrouter_key_limit\",\"remedy_hint\":\"Raise or remove this API key's usage limit at https://openrouter."
   }
