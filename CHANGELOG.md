@@ -1,5 +1,7 @@
 Blue Agent changelog
 
+2026-12-13, v2026.12.13. The key switch script is now version 6. It fixes the phone DNS, clones and pulls the runner, and deploys with the new Anthropic key. The olive doctrine was removed.
+
 2026-11-28, v2026.11.28. The footer now tags one link with the site name.
 
 2026-11-25, v2026.11.25. Added a creator seal to the dashboard footer with a donate link. The README now points to the changelog instead of repeating the latest change.
