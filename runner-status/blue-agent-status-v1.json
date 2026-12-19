@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T02:03:22.346Z",
- "why": "catch up",
+ "updated": "2026-12-19T02:03:24.074Z",
+ "why": "blue started",
  "version": 6,
  "anthropicKeyEndsWith": "2AAA",
  "openrouterKeyEndsWith": "adad",
@@ -25,8 +25,21 @@
    "purple"
   ]
  },
- "active": [],
+ "active": [
+  "blue"
+ ],
  "runs": [
+  {
+   "id": "mxtrwbo1c8a597",
+   "agent": "blue",
+   "doctrine": "blue",
+   "model": "claude-opus-5-5",
+   "trigger": "scheduled 02:00 UTC",
+   "status": "running",
+   "saved": false,
+   "started": "2026-12-19T02:03:24.049Z",
+   "turns": 0
+  },
   {
    "id": "mxtrw7su98cf7b",
    "agent": "dq-plum-opus",
@@ -338,19 +351,6 @@
    "ended": "2026-12-17T19:03:14.548Z",
    "turns": 0,
    "error": "Anthropic API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci7pM2aqYZARiJbiXT48j\"}"
-  },
-  {
-   "id": "mxrvb2p4bbb618",
-   "agent": "dq-lilac-opus",
-   "doctrine": "lilac",
-   "model": "claude-opus-5-5",
-   "trigger": "scheduled 18:00 UTC",
-   "status": "error",
-   "saved": false,
-   "started": "2026-12-17T18:03:18.760Z",
-   "ended": "2026-12-17T18:03:19.409Z",
-   "turns": 0,
-   "error": "Anthropic API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci7jn1qZSVFb3A7o5YjyQ\"}"
   }
  ]
 }
