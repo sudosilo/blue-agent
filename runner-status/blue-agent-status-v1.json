@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T01:07:34.634Z",
- "why": "hourly",
+ "updated": "2026-12-25T02:02:50.467Z",
+ "why": "dq-plum-opus started",
  "version": 6,
  "anthropicKeyEndsWith": "2AAA",
  "openrouterKeyEndsWith": "adad",
@@ -25,8 +25,21 @@
    "purple"
   ]
  },
- "active": [],
+ "active": [
+  "dq-plum-opus"
+ ],
  "runs": [
+  {
+   "id": "my2cipppe820f4",
+   "agent": "dq-plum-opus",
+   "doctrine": "plum",
+   "model": "claude-opus-5-5",
+   "trigger": "scheduled 02:00 UTC",
+   "status": "running",
+   "saved": false,
+   "started": "2026-12-25T02:02:50.413Z",
+   "turns": 0
+  },
   {
    "id": "my21sw3p107a2b",
    "agent": "dq-cobalt-opus",
@@ -338,19 +351,6 @@
    "ended": "2026-12-23T18:02:50.616Z",
    "turns": 0,
    "error": "Anthropic API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiK6bPNY2XovZFkEKX1Du\"}"
-  },
-  {
-   "id": "my0fxgp2e64e3f",
-   "agent": "dq-lavender-opus",
-   "doctrine": "lavender",
-   "model": "claude-opus-5-5",
-   "trigger": "scheduled 18:00 UTC",
-   "status": "error",
-   "saved": false,
-   "started": "2026-12-23T18:02:45.062Z",
-   "ended": "2026-12-23T18:02:45.750Z",
-   "turns": 0,
-   "error": "Anthropic API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiK6b2Ztq19z2jm2kVy5n\"}"
   }
  ]
 }
